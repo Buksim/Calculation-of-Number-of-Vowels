@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Vowel Counter</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='Style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h2>Vowel Counter</h2>
+
+    <form method="POST">
+        <label>Enter your Text:</label>
+        <input type="text" name="text" required>
+
+        <button type="submit">Count Vowels</button>
+    </form>
+
+    {% if Result %}
+    <div class="result">
+        <p>{{ result }}</p>
+    </div>
+    {% endif %}
+
+    <a class="link" href="/personal">Go to Personal User Page</a>
+</div>
+
+</body>
+</html>
